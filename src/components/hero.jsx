@@ -32,9 +32,7 @@ export default function Hero () {
 
                     {/* Elevator Pitch */}
                     <p className='text-lg text-slate-400 max-w-xl leading-relaxed -mt-4'>
-                        I'm looking for internship and early-career software engineering 
-                        opportunities where I can help teams ship clean interfaces, reliable 
-                        workflows, and tools people actually use.
+                        Curious by default. Built on purpose.
                     </p>
 
                     {/* Call to Action Buttons */}
